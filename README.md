@@ -67,7 +67,7 @@ run page: `vscpl1drv-virtualcan-linux-x86_64`, `-linux-arm64`, `-linux-armhf`,
 
 ## Documentation
 
-The [docs](docs/README.md) folder (a docsify site): overview, configuration,
+Read it at <https://grodansparadis.github.io/vscpl1drv-virtualcan/>. The [docs](docs/README.md) folder (a docsify site): overview, configuration,
 the bus protocol, how the driver works, the CANAL API, building and testing.
 `man vscpl1drv-virtualcan` after installing.
 
