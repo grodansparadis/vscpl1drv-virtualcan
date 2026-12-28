@@ -8,6 +8,8 @@
 [![Windows](https://github.com/grodansparadis/vscpl1drv-virtualcan/actions/workflows/build-windows.yml/badge.svg?branch=master)](https://github.com/grodansparadis/vscpl1drv-virtualcan/actions/workflows/build-windows.yml?query=branch%3Amaster+is%3Asuccess)
 [![Project Status: Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 
+**Documentation:** <https://grodansparadis.github.io/vscpl1drv-virtualcan/>
+
 A VSCP Level I ([CANAL](https://grodansparadis.github.io/vscp-doc-canal))
 driver for the **Qt virtual CAN bus**: the bus that Qt's `virtualcan` CAN bus
 plugin uses. With it, CANAL hosts (the VSCP daemon, VSCP Works, vscp-cli, the
